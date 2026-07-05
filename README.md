@@ -1,8 +1,8 @@
-# EarthyWay 🌱
+# EarthyWay
 
 **EarthyWay (EcoRideShare)** is a modern Java-based carpooling and ride-sharing platform designed to promote eco-friendly travel. By connecting drivers with empty seats to passengers traveling the same route, EarthyWay helps users "Travel Greener, Spend Less" while actively tracking CO2 savings.
 
-## 🚀 Features
+## Features
 
 - **User Roles:** Distinct experiences for Drivers and Passengers.
 - **Ride Management:** Publish rides, search for available routes (From, To, Date), and book seats.
@@ -10,7 +10,7 @@
 - **Modern UI:** A beautiful, responsive fluid layout featuring glassmorphic designs, custom eco-themed color palettes, and interactive components.
 - **Secure Authentication:** Password hashing using BCrypt.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Backend:** Java 23, Jakarta Servlet API 6.0, JSP, JSTL
 - **Frontend:** HTML, CSS (Custom Design System with Inter/Plus Jakarta Sans), JavaScript
@@ -18,7 +18,7 @@
 - **Build Tool:** Apache Maven
 - **Server:** Apache Tomcat 11 (or equivalent Servlet 6.0 container)
 
-## 💻 Local Setup Instructions
+## Local Setup Instructions
 
 Follow these steps to set up and run the EarthyWay platform on your local machine (Windows, macOS, or Linux).
 
@@ -58,5 +58,5 @@ Once Tomcat has successfully started and deployed the application, open your web
 http://localhost:8080/earthyway
 ```
 
-## 🎨 Design System
+## Design System
 EarthyWay utilizes a custom design system heavily featuring modern CSS properties like glassmorphism, fluid layouts, and a vibrant green eco-themed palette. For detailed UI guidelines, refer to the [DESIGN.md](DESIGN.md) file.
